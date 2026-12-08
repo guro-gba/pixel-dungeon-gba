@@ -1,0 +1,9 @@
+build/
+build_dbg/
+*.elf
+*.map
+*.sav
+/emberdeep.gba
+/emberdeep_dbg.gba
+bn_ofiles.txt
+__pycache__/
